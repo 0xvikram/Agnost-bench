@@ -1,0 +1,22 @@
+{
+  "name": "@agnost-bench/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "agnost-bench": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "serve": "tsx src/index.ts serve"
+  },
+  "dependencies": {
+    "@agnost-bench/agnost": "0.1.0",
+    "@agnost-bench/core": "0.1.0",
+    "@agnost-bench/dashboard": "0.1.0",
+    "@agnost-bench/types": "0.1.0",
+    "commander": "^14.0.0",
+    "tsx": "^4.19.4"
+  }
+}

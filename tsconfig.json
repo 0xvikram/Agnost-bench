@@ -1,0 +1,28 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "references": [
+    {
+      "path": "./packages/types"
+    },
+    {
+      "path": "./packages/core"
+    },
+    {
+      "path": "./packages/agnost"
+    },
+    {
+      "path": "./apps/dashboard/tsconfig.server.json"
+    },
+    {
+      "path": "./apps/cli"
+    }
+  ],
+  "include": [
+    "src/**/*.ts"
+  ]
+}

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "seed-yeri-v1-1",
+    "agent": "yeri-v1",
+    "task": "build express api",
+    "latency": 1420,
+    "success": true,
+    "steps": [
+      {
+        "name": "plan",
+        "latency": 180,
+        "success": true
+      },
+      {
+        "name": "generate",
+        "latency": 920,
+        "success": true
+      },
+      {
+        "name": "verify",
+        "latency": 320,
+        "success": true
+      }
+    ],
+    "timestamp": 1712044800000
+  },
+  {
+    "id": "seed-yeri-v1-2",
+    "agent": "yeri-v1",
+    "task": "build express api",
+    "latency": 1680,
+    "success": false,
+    "steps": [
+      {
+        "name": "plan",
+        "latency": 200,
+        "success": true
+      },
+      {
+        "name": "generate",
+        "latency": 1100,
+        "success": false
+      }
+    ],
+    "timestamp": 1712131200000
+  },
+  {
+    "id": "seed-yeri-v2-1",
+    "agent": "yeri-v2",
+    "task": "build express api",
+    "latency": 1205,
+    "success": true,
+    "steps": [
+      {
+        "name": "plan",
+        "latency": 160,
+        "success": true
+      },
+      {
+        "name": "generate",
+        "latency": 760,
+        "success": true
+      },
+      {
+        "name": "verify",
+        "latency": 285,
+        "success": true
+      }
+    ],
+    "timestamp": 1712217600000
+  },
+  {
+    "id": "seed-yeri-v2-2",
+    "agent": "yeri-v2",
+    "task": "build express api",
+    "latency": 1315,
+    "success": true,
+    "steps": [
+      {
+        "name": "plan",
+        "latency": 170,
+        "success": true
+      },
+      {
+        "name": "generate",
+        "latency": 820,
+        "success": true
+      },
+      {
+        "name": "verify",
+        "latency": 325,
+        "success": true
+      }
+    ],
+    "timestamp": 1712304000000
+  },
+  {
+    "id": "83238e09-ffd0-4098-b186-086f9a61966d",
+    "agent": "demo-fast",
+    "task": "build express api",
+    "latency": 674,
+    "success": true,
+    "steps": [
+      {
+        "name": "plan",
+        "latency": 90,
+        "success": true
+      },
+      {
+        "name": "generate",
+        "latency": 320,
+        "success": true
+      },
+      {
+        "name": "verify",
+        "latency": 110,
+        "success": true
+      }
+    ],
+    "timestamp": 1775077112985,
+    "output": "Fast agent completed \"build express api\" successfully"
+  },
+  {
+    "id": "03c89b1e-161c-4d3b-b6c5-71c85d5f54c8",
+    "agent": "demo-fast",
+    "task": "build express api",
+    "latency": 713,
+    "success": true,
+    "steps": [
+      {
+        "name": "plan",
+        "latency": 105,
+        "success": true
+      },
+      {
+        "name": "generate",
+        "latency": 355,
+        "success": true
+      },
+      {
+        "name": "verify",
+        "latency": 130,
+        "success": true
+      }
+    ],
+    "timestamp": 1775077114996,
+    "output": "Fast agent completed \"build express api\" successfully"
+  },
+  {
+    "id": "5e58d43a-8b15-48cb-a31d-cd4da59c2164",
+    "agent": "demo-fast",
+    "task": "build express api",
+    "latency": 849,
+    "success": true,
+    "steps": [
+      {
+        "name": "plan",
+        "latency": 120,
+        "success": true
+      },
+      {
+        "name": "generate",
+        "latency": 390,
+        "success": true
+      },
+      {
+        "name": "verify",
+        "latency": 110,
+        "success": true
+      }
+    ],
+    "timestamp": 1775077116460,
+    "output": "Fast agent completed \"build express api\" successfully"
+  },
+  {
+    "id": "f9408582-faaf-4bba-8ed2-7d3a788a4e84",
+    "agent": "demo-fast",
+    "task": "build express api",
+    "latency": 808,
+    "success": true,
+    "steps": [
+      {
+        "name": "plan",
+        "latency": 90,
+        "success": true
+      },
+      {
+        "name": "generate",
+        "latency": 425,
+        "success": true
+      },
+      {
+        "name": "verify",
+        "latency": 130,
+        "success": true
+      }
+    ],
+    "timestamp": 1775077117852,
+    "output": "Fast agent completed \"build express api\" successfully"
+  },
+  {
+    "id": "5846295b-5e3e-4ef2-8e1f-df22d9b6f94d",
+    "agent": "demo-fast",
+    "task": "build express api",
+    "latency": 612,
+    "success": false,
+    "steps": [
+      {
+        "name": "plan",
+        "latency": 105,
+        "success": true
+      },
+      {
+        "name": "generate",
+        "latency": 320,
+        "success": false
+      }
+    ],
+    "timestamp": 1775077119088,
+    "output": "Fast agent failed while generating output for \"build express api\""
+  },
+  {
+    "id": "4de376b3-9c1c-42ce-b7bd-19e01ac0103a",
+    "agent": "demo-careful",
+    "task": "build express api",
+    "latency": 887,
+    "success": true,
+    "steps": [
+      {
+        "name": "research",
+        "latency": 170,
+        "success": true
+      },
+      {
+        "name": "synthesize",
+        "latency": 420,
+        "success": true
+      },
+      {
+        "name": "review",
+        "latency": 180,
+        "success": true
+      }
+    ],
+    "timestamp": 1775077142330,
+    "output": "Careful agent completed \"build express api\" with extra review"
+  },
+  {
+    "id": "7e6bf29c-38ab-401b-8d12-89e098b2098b",
+    "agent": "demo-careful",
+    "task": "build express api",
+    "latency": 1014,
+    "success": true,
+    "steps": [
+      {
+        "name": "research",
+        "latency": 200,
+        "success": true
+      },
+      {
+        "name": "synthesize",
+        "latency": 470,
+        "success": true
+      },
+      {
+        "name": "review",
+        "latency": 215,
+        "success": true
+      }
+    ],
+    "timestamp": 1775077144489,
+    "output": "Careful agent completed \"build express api\" with extra review"
+  },
+  {
+    "id": "3738c391-b8a1-4524-9b12-b363a0cc7ed3",
+    "agent": "demo-careful",
+    "task": "build express api",
+    "latency": 1049,
+    "success": true,
+    "steps": [
+      {
+        "name": "research",
+        "latency": 230,
+        "success": true
+      },
+      {
+        "name": "synthesize",
+        "latency": 520,
+        "success": true
+      },
+      {
+        "name": "review",
+        "latency": 180,
+        "success": true
+      }
+    ],
+    "timestamp": 1775077146154,
+    "output": "Careful agent completed \"build express api\" with extra review"
+  },
+  {
+    "id": "669b84c0-f02c-46b2-995d-e46928000e72",
+    "agent": "demo-careful",
+    "task": "build express api",
+    "latency": 1085,
+    "success": true,
+    "steps": [
+      {
+        "name": "research",
+        "latency": 170,
+        "success": true
+      },
+      {
+        "name": "synthesize",
+        "latency": 570,
+        "success": true
+      },
+      {
+        "name": "review",
+        "latency": 215,
+        "success": true
+      }
+    ],
+    "timestamp": 1775077147827,
+    "output": "Careful agent completed \"build express api\" with extra review"
+  },
+  {
+    "id": "743d9790-15dc-4d89-9fba-7a5804d65c18",
+    "agent": "demo-careful",
+    "task": "build express api",
+    "latency": 922,
+    "success": true,
+    "steps": [
+      {
+        "name": "research",
+        "latency": 200,
+        "success": true
+      },
+      {
+        "name": "synthesize",
+        "latency": 420,
+        "success": true
+      },
+      {
+        "name": "review",
+        "latency": 180,
+        "success": true
+      }
+    ],
+    "timestamp": 1775077149391,
+    "output": "Careful agent completed \"build express api\" with extra review"
+  }
+]

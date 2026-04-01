@@ -1,0 +1,14 @@
+{
+  "agents": {
+    "demo-fast": {
+      "command": "node",
+      "args": ["demo-agents/agent-fast/index.js"],
+      "cwd": "."
+    },
+    "demo-careful": {
+      "command": "node",
+      "args": ["demo-agents/agent-careful/index.js"],
+      "cwd": "."
+    }
+  }
+}

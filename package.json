@@ -1,0 +1,33 @@
+{
+  "name": "agnost-bench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Benchmark, compare, and visualize AI agents with Agnost observability integration.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "tsc -b tsconfig.json && npm run build:client --workspace @agnost-bench/dashboard",
+    "dev:dashboard": "npm run dev --workspace @agnost-bench/dashboard",
+    "cli": "npm run dev --workspace @agnost-bench/cli --",
+    "serve": "npm run serve --workspace @agnost-bench/cli --"
+  },
+  "dependencies": {
+    "@agnost-bench/agnost": "0.1.0",
+    "@agnost-bench/core": "0.1.0",
+    "@agnost-bench/types": "0.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

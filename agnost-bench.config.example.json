@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "yeri-v1": {
+      "command": "node",
+      "args": ["scripts/agent-runner.js"],
+      "cwd": ".",
+      "env": {
+        "MODEL": "v1"
+      }
+    },
+    "yeri-v2": {
+      "command": "node",
+      "args": ["scripts/agent-runner.js"],
+      "cwd": ".",
+      "env": {
+        "MODEL": "v2"
+      }
+    }
+  }
+}
